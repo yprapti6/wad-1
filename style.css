@@ -1,0 +1,165 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #f8f5f2;
+    overflow-x: hidden;
+}
+
+.sidebar {
+    min-height: 100vh;
+    background: linear-gradient(to bottom, #5c4033, #7a5a48);
+    color: white;
+    padding: 25px;
+    position: fixed;
+    width: 260px;
+}
+
+.sidebar h2 {
+    font-weight: bold;
+    margin-bottom: 40px;
+}
+
+.sidebar a {
+    display: block;
+    color: #f5e9df;
+    text-decoration: none;
+    padding: 14px 18px;
+    margin-bottom: 15px;
+    border-radius: 14px;
+    transition: 0.3s;
+    font-size: 17px;
+}
+
+.sidebar a:hover {
+    background: rgba(255,255,255,0.15);
+    transform: translateX(5px);
+}
+
+.main-content {
+    margin-left: 260px;
+    padding: 35px;
+}
+
+.top-header {
+    background: white;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    margin-bottom: 30px;
+}
+
+.top-header h1 {
+    color: #5c4033;
+    font-weight: bold;
+}
+
+.custom-btn {
+    background: #5c4033 !important;
+    border: none !important;
+}
+
+.card-box {
+    background: white;
+    border-radius: 24px;
+    padding: 25px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+    border: 1px solid #eadfd7;
+}
+
+.card-box:hover {
+    transform: translateY(-6px);
+}
+
+.card-icon {
+    width: 65px;
+    height: 65px;
+    background: #f3ebe5;
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    color: #5c4033;
+    margin-bottom: 18px;
+}
+
+.card-box h3 {
+    color: #7a5a48;
+    font-size: 18px;
+}
+
+.card-box h2 {
+    color: #5c4033;
+    font-weight: bold;
+}
+
+.activity-section {
+    background: white;
+    border-radius: 24px;
+    padding: 25px;
+    margin-top: 30px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+.activity-title {
+    color: #5c4033;
+    font-weight: bold;
+}
+
+.activity-item {
+    background: #f8f5f2;
+    padding: 18px;
+    border-radius: 16px;
+    margin-bottom: 15px;
+    border-left: 6px solid #5c4033;
+}
+
+.profile-card {
+    background: linear-gradient(to bottom right, #5c4033, #8b6b5a);
+    color: white;
+    border-radius: 24px;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+.profile-card .circle {
+    width: 100px;
+    height: 100px;
+    background: white;
+    color: #5c4033;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+    font-weight: bold;
+    margin: auto;
+    margin-bottom: 20px;
+}
+
+.small-box {
+    background: rgba(255,255,255,0.15);
+    padding: 18px;
+    border-radius: 18px;
+    margin-top: 20px;
+}
+
+@media(max-width: 768px) {
+
+    .sidebar {
+        position: relative;
+        width: 100%;
+        min-height: auto;
+    }
+
+    .main-content {
+        margin-left: 0;
+    }
+}
